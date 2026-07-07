@@ -66,6 +66,9 @@ This file is a routing and verification aid, not a replacement for checking the 
 
 ## Topic-to-module routing
 
+- “不像原生” / common UI mistakes / quick risk scan: load `references/anti-patterns.md`.
+- API names, OS availability, migration targets: load `references/api-availability.md`.
+- UIKit, AppKit, storyboard, or mixed SwiftUI/UIKit projects: load `rules/legacy-frameworks.md`.
 - Liquid Glass, materials, visual refresh, custom glass, glass APIs, and adoption strategy: load `rules/liquid-glass.md`.
 - Toolbars, tab bars, sidebars, search, split views, scroll edge effects, iPad windows, menu bar, and adaptive navigation: load `rules/navigation-bars-search.md`.
 - Color, typography, layout, app icons, Icon Composer, SF Symbols, motion, writing, and visual hierarchy: load `rules/foundations-visual.md`.
