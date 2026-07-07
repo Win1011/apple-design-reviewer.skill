@@ -9,6 +9,9 @@ Use this file as the source map for the `apple-design-reviewer` skill. Prefer cu
 - What’s new in design guidance: `https://developer.apple.com/design/whats-new/`
 - Apple Design Resources: `https://developer.apple.com/design/resources/`
 - Latest official docs checklist: `references/latest-official-docs-checklist.md`
+- Anti-patterns catalog: `references/anti-patterns.md`
+- API availability quick reference: `references/api-availability.md`
+- Skill changelog: `references/skill-changelog.md`
 - WWDC25 design videos: `https://developer.apple.com/videos/wwdc2025/`
 - Design videos: `https://developer.apple.com/videos/design/`
 - SwiftUI documentation: `https://developer.apple.com/documentation/swiftui`
@@ -141,10 +144,17 @@ Principles and snippets:
 - Undo and redo
 - Workouts
 
+## Module map (skill files)
+
+- Anti-patterns and “feels non-native” diagnosis: `references/anti-patterns.md`
+- API availability before recommending iOS 26+ features: `references/api-availability.md`
+- UIKit, AppKit, mixed projects: `rules/legacy-frameworks.md`
+
 ## Required behavior
 
 - Do not claim complete coverage of every Apple page from memory.
 - Use this coverage map to decide which reference or rule file to load.
+- For existing UI reviews, scan `references/anti-patterns.md` before detailed component rules.
 - When the user asks for “今年,” “最新,” “all current design docs,” or a similar broad claim, also load `references/latest-official-docs-checklist.md`.
 - For current implementation APIs, prefer Apple Developer documentation over WWDC transcript wording.
 - For design intent and rationale, use HIG and WWDC design sessions.
